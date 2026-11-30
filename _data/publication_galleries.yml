@@ -16,16 +16,17 @@ GHL2025SJSC:
       of the right propeller. The mesh contains 62,996 triangles, and the time step is 0.02.
   - title: Counter-rotating propellers in the Bazilevs–Hughes benchmark
     width: 1920
-    height: 1000
-    video: /assets/video/bazilevs-hughes-two-propellers.mp4
-    poster: /assets/video/bazilevs-hughes-two-propellers.jpg
+    height: 1120
+    video: /assets/video/bazilevs-hughes-two-propellers.mp4?v=2
+    poster: /assets/video/bazilevs-hughes-two-propellers.jpg?v=2
     description: >-
       Two four-bladed propellers start impulsively in a fluid initially at rest.
       The left propeller turns clockwise and the right propeller counterclockwise, both at a
       prescribed angular speed of π/10. The animation follows their first three revolutions (t = 0–60).
     panels: >-
-      Instantaneous streamlines are shown in the laboratory frame and colored by pressure.
-      The pressure has zero spatial mean, and the color scale updates with each snapshot.
+      Blue indicates negative pressure and orange indicates positive pressure, relative to the
+      spatial mean. The scale is fixed across all 61 snapshots and gives more color contrast near zero.
+      The dark lines show instantaneous streamlines in the laboratory frame. Dashed circles mark the sliding interfaces.
     parameters: >-
       The blade geometry was reconstructed from Figure 4 of the original benchmark. The tip radius
       is 2.5 and the kinematic viscosity is 0.01, giving Re = 196.35 based on tip speed and radius.

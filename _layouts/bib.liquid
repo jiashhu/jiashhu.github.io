@@ -254,27 +254,32 @@
       {% if gallery %}
         <details class="mt-1">
           <summary class="btn btn-sm z-depth-0">Gallery</summary>
-          <figure class="mt-2 mb-2">
-            <h3 class="h5" id="gallery-title-{{ entry.key }}">{{ gallery.title | escape }}</h3>
-            <video
-              class="img-fluid rounded w-100"
-              width="1680"
-              height="972"
-              controls
-              playsinline
-              preload="none"
-              poster="{{ gallery.poster | relative_url }}"
-              aria-labelledby="gallery-title-{{ entry.key }}"
-            >
-              <source src="{{ gallery.video | relative_url }}" type="video/mp4">
-              <a href="{{ gallery.video | relative_url }}">Open the MP4 video</a>
-            </video>
-            <figcaption class="text-left mt-2">
-              <p>{{ gallery.description | escape }}</p>
-              <p>{{ gallery.panels | escape }}</p>
-              <p>{{ gallery.parameters | escape }}</p>
-            </figcaption>
-          </figure>
+          {% for film in gallery %}
+            <figure class="mt-2 mb-2">
+              <h3 class="h5" id="gallery-title-{{ entry.key }}-{{ forloop.index }}">{{ film.title | escape }}</h3>
+              <video
+                class="img-fluid rounded w-100"
+                width="{{ film.width }}"
+                height="{{ film.height }}"
+                controls
+                playsinline
+                preload="none"
+                poster="{{ film.poster | relative_url }}"
+                aria-labelledby="gallery-title-{{ entry.key }}-{{ forloop.index }}"
+              >
+                <source src="{{ film.video | relative_url }}" type="video/mp4">
+                <a href="{{ film.video | relative_url }}">Open the MP4 video</a>
+              </video>
+              <figcaption class="text-left mt-2">
+                <p>{{ film.description | escape }}</p>
+                <p>{{ film.panels | escape }}</p>
+                <p>{{ film.parameters | escape }}</p>
+                {% if film.reference %}
+                  <p><a href="{{ film.reference | escape }}">{{ film.reference_label | escape }}</a></p>
+                {% endif %}
+              </figcaption>
+            </figure>
+          {% endfor %}
         </details>
       {% endif %}
     </div>

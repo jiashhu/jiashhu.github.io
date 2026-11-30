@@ -1,0 +1,14 @@
+GHL2025SJSC:
+  title: Two propellers drive a third through the flow
+  video: /assets/video/three-propeller-flow.mp4
+  poster: /assets/video/three-propeller-flow.jpg
+  description: >-
+    The two four-bladed propellers on the left start counterclockwise with angular speed 3.
+    The flow they generate sets the right propeller in motion from rest. It turns clockwise
+    through 236.15° about its fixed axis by t = 18. All three propellers rotate freely after release.
+  panels: >-
+    The left panel shows fluid speed and instantaneous streamlines. The right panel shows
+    pressure around the right propeller. Both color scales are fixed throughout.
+  parameters: >-
+    The fluid viscosity is 1.5. Each left propeller has 3,000 times the moment of inertia
+    of the right propeller. The mesh contains 62,996 triangles, and the time step is 0.02.

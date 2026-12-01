@@ -1,0 +1,1 @@
+document.querySelectorAll("[data-news-rows]").forEach((e=>{const t=Array.from(e.querySelector("table").rows).slice(0,Number(e.dataset.newsRows)),r=()=>{const r=t.reduce(((e,t)=>e+t.getBoundingClientRect().height),0);e.style.maxHeight=Math.ceil(r)+"px"};r();const o=new ResizeObserver(r);t.forEach((e=>o.observe(e)))}));

@@ -99,41 +99,19 @@
   ],
   "skills": [
     {
-      "name": "Python for finite element methods",
-      "level": "Master",
+      "name": "Numerical analysis",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "ngsolve",
-        "firedrake",
-        "fenics"
+        "Finite element methods for PDEs",
+        "Stability and error analysis"
       ]
     },
     {
-      "name": "C++ for numerical analysis",
-      "level": "Master",
+      "name": "Scientific computing in Python and C++",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "deal.II",
-        "libmesh",
-        "trilinos"
-      ]
-    },
-    {
-      "name": "MATLAB for scientific computing",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "spectral methods"
-      ]
-    },
-    {
-      "name": "LaTeX for scientific writing",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "TikZ",
-        "Beamer",
-        "BibTeX"
+        "Sparse matrix assembly and linear solvers",
+        "Numerical convergence studies"
       ]
     }
   ],

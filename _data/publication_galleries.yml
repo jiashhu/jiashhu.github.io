@@ -22,7 +22,8 @@ GHL2025SJSC:
     description: >-
       Two four-bladed propellers start impulsively in a fluid initially at rest.
       The left propeller turns clockwise and the right propeller counterclockwise, both at a
-      prescribed angular speed of π/10. The animation follows their first three revolutions (t = 0–60).
+      prescribed angular speed of π/10. The rotation frequency is f = 0.05 revolutions per unit time
+      (one revolution every 20 time units). The animation follows their first three revolutions (t = 0–60).
     panels: >-
       Blue indicates negative pressure and orange indicates positive pressure, relative to the
       spatial mean. The scale is fixed across all 61 snapshots and gives more color contrast near zero.
@@ -30,6 +31,6 @@ GHL2025SJSC:
     parameters: >-
       The blade geometry was reconstructed from Figure 4 of the original benchmark. The tip radius
       is 2.5 and the kinematic viscosity is 0.01, giving Re = 196.35 based on tip speed and radius.
-      The time step is 0.02.
+      With this definition of Re, the Taylor number is Ta = 4 Re² ≈ 1.54 × 10⁵. The time step is 0.02.
     reference: https://doi.org/10.1007/s00466-008-0277-z
     reference_label: Bazilevs and Hughes (2008)

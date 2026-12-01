@@ -97,24 +97,6 @@
   ],
   "publications": [
   ],
-  "skills": [
-    {
-      "name": "Numerical analysis",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Finite element methods for PDEs",
-        "Stability and error analysis"
-      ]
-    },
-    {
-      "name": "Scientific computing in Python and C++",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Sparse matrix assembly and linear solvers",
-        "Numerical convergence studies"
-      ]
-    }
-  ],
   "languages": [
     {
       "language": "Chinese",

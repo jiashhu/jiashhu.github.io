@@ -185,12 +185,7 @@ ninja.data = [{
           section: "News",},{id: "news-talk-at-第23届csiam年会-changsha-china",
           title: 'talk at 第23届CSIAM年会, Changsha, China',
           description: "",
-          section: "News",},{id: "projects-surface-evolution",
-          title: 'Surface evolution',
-          description: "solved by parametric finite element methods",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
